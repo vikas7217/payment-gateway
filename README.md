@@ -25,3 +25,19 @@ The key lets the server return the existing order instead of creating a duplicat
 
 Decimal values in JavaScript are floating point, so 0.1 + 0.2 is not exactly 0.3.
 Integer paise keeps totals, fees and settlements exact after rounding each fee once.
+
+## installation command
+
+cd fintech-payment-assessment
+npm install
+
+cd question3
+npm install
+
+## run command
+
+npm run api
+
+# run command question3
+cd question3
+npm run dev
