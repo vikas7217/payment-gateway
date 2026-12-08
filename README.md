@@ -32,6 +32,7 @@ cd fintech-payment-assessment
 npm install
 
 cd question3
+
 npm install
 
 ## run command
@@ -40,4 +41,5 @@ npm run api
 
 ### run command question3
 cd question3
+
 npm run dev
